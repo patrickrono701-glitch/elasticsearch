@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+kip.venv/
+.env
+
+# Environment / config files
+*.env
+.env.*
+*.ini
+*.cfg
+*.yaml
+*.yml
+
+# Database dumps / local databases
+*.sqlite3
+*.db
+*.dump
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+kip.venv/

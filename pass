@@ -1,0 +1,5 @@
+6lZkOu-+O-uEU*GNNPx2
+
+sudo cp /etc/elasticsearch/certs/http_ca.crt ~/http_ca.crt
+sudo chown $USER:$USER ~/http_ca.crt
+chmod 644 ~/http_ca.crt
